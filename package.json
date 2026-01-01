@@ -1,0 +1,15 @@
+{
+  "name": "loom-desk",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "microbundle src/warp.js -f umd -o dist/warp.umd.js --name Warp && microbundle src/weft.js -f umd -o dist/weft.umd.js --name Weft && cp pages/*.html dist/",
+    "folio": "node tools/folio.cjs",
+    "locate": "node tools/locate.cjs",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "microbundle": "0.15.1",
+    "source-map": "0.6.1"
+  }
+}
