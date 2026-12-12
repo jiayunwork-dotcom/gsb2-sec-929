@@ -4,6 +4,6 @@
 
 安装用 `npm ci`，`npm test` 检查换算和取整。`npm run build` 生成给网站的 `dist/`，整个目录同步到静态站点。`warp.html`、`weft.html` 各有一张卡，`pair.html` 把两种用量放在一起。
 
-课前在构建后跑 `npm run folio`，把 `folio/` 整个发给各组，每个 HTML 单独存到电脑上就能用。网站可以随时更新，只有重新导出才换讲义。
+课前在构建后跑 `npm run folio`，把 `folio/` 整个发给各组，每个 HTML 单独存到电脑上就能用。网站可以随时更新，只有重新导出才换讲义。`dist/` 不保留 `.map` 等映射文件，`folio/` 的 HTML 里也没有映射链接和源码正文。
 
-备课时用 `npm run locate -- src/measure.mjs 3` 查网站脚本里对应这个源文件这一行的全部标记点，供调试器下断点。参数是仓内路径和从 1 数的行号。输出 JSON 数组，`file` 是产物的仓内路径，`line` 从 1 数、`column` 从 0 数（UTF-16 码元）。没有标记点时输出空数组。
+备课时用 `npm run locate -- src/measure.mjs 3` 查`dist/` 网站脚本和最近一次成功导出的 `folio/` 讲义里对应这个源文件这一行的全部标记点，供调试器下断点。参数是仓内路径和从 1 数的行号。输出 JSON 数组，`file` 是产物的仓内路径，`line` 从 1 数、`column` 从 0 数（UTF-16 码元）；讲义里的行列从整份 HTML 开头算。没有标记点时输出空数组。

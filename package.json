@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "build": "microbundle src/warp.js -f umd -o dist/warp.umd.js --name Warp && microbundle src/weft.js -f umd -o dist/weft.umd.js --name Weft && cp pages/*.html dist/",
+    "build": "microbundle src/warp.js -f umd -o dist/warp.umd.js --name Warp && microbundle src/weft.js -f umd -o dist/weft.umd.js --name Weft && cp pages/*.html dist/ && node tools/build-finish.cjs",
     "folio": "node tools/folio.cjs",
     "locate": "node tools/locate.cjs",
     "test": "node --test"
